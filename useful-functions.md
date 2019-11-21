@@ -1,2 +1,2 @@
 These are the uses of functions:
-* `encryptMessage(publicKey,msg)` encrypt `string` `msg` with `AES-CBC` key `publicKey` and the local `IV`. Returns a `string` containing the "ciphertext".
+* `encryptMessage(publicKey,msg,[IV(Uint8Array(16)]))` encrypt `string` `msg` with `AES-CBC` key `publicKey` and the local `IV`. Returns a `string` containing the "ciphertext".
